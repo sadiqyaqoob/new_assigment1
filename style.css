@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h3 {
+  margin: 10px 0;
+  padding: 6px 0;
+}
+
+p {
+  margin: 4px 0;
+  padding: 4px 0;
+}
+
+h3 {
+  background-color: aqua;
+  padding: 8px;
+  clear: both;
+
+}
+
+
+table {
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+table, tr, td, th {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+
+div {
+  margin: 10px 0;
+}
+
+h4 {
+  display: inline-block;
+  margin-right: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 6px 12px;
+}
+
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.side-img {
+  width: 220px;
+  height: 300px;
+  /* margin-left: 20px; */
+  margin-top: 50px;
+}
+
+
+.text-area {
+  flex: 1;
+}
